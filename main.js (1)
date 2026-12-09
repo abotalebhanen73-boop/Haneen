@@ -1,0 +1,9 @@
+document.getElementById("welcomeButton").onclick = function() {
+    alert("Welcome to my page!");
+}
+document.getElementById("colorButton").onclick = function() {
+    document.body.style.backgroundColor = "#DDEBF7";
+}
+document.getElementById("lastButton").onclick = function() {
+    alert("Thank you for visiting my page!");
+}
